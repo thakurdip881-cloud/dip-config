@@ -5,5 +5,12 @@
  "whatsapp": "9167352633",
  "reg_on": true,
  "license_on": false,
- "check_min": 1440
+ "check_min": 1440,
+ "users": {
+  "9661bd4f5d99ce5f": {
+   "exp": "20280309",
+   "auto": true,
+   "b": false
+  }
+ }
 }
